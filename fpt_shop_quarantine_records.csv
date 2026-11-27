@@ -1,0 +1,13 @@
+﻿Order_ID,Order_Date,Store_ID,Customer_ID,Product_Category,Quantity,Unit_Price,Payment_Method,Error_Code,Quarantine_Reason
+FPT-ORD-1007,2025-06-06,FPT_007,,Tablet,2,26000000,Tiền mặt (COD),ERR_05_MISSING_MANDATORY,Khuyết thiếu trường: Customer_ID
+FPT-ORD-1012,2025-03-08,FPT_015,CUST-697,Tablet,-2,9000000,Chuyển khoản QR,ERR_02_INVALID_NUMERIC,Số lượng (-2) hoặc đơn giá (9000000) không hợp lệ / <= 0
+FPT-ORD-1015,2025-04-20,FPT_009,CUST-208,Phụ kiện,3,650000,Chuyển khoản QR,ERR_01_DUPLICATE,Trùng mã đơn hàng FPT-ORD-1015
+FPT-ORD-1018,2025-08-24,FPT_015,CUST-680,Smartphone,2,22000000,,ERR_05_MISSING_MANDATORY,Khuyết thiếu trường: Payment_Method
+FPT-ORD-1023,2025-08-26,FPT_012,,Tablet,2,9000000,Chuyển khoản QR,ERR_05_MISSING_MANDATORY,Khuyết thiếu trường: Customer_ID
+FPT-ORD-1028,2025-08-09,FPT_003,CUST-488,Smartphone,4,-500000,Thẻ tín dụng,ERR_02_INVALID_NUMERIC,Số lượng (4) hoặc đơn giá (-500000) không hợp lệ / <= 0
+FPT-ORD-1030,2025-11-07,FPT_007,CUST-773,Phụ kiện,3,650000,Tiền mặt (COD),ERR_01_DUPLICATE,Trùng mã đơn hàng FPT-ORD-1030
+FPT-ORD-1040,2025-03-18,FPT_009,CUST-136,Phụ kiện,250,250000,Tiền mặt (COD),ERR_03_EXTREME_OUTLIER,"Ngoại lai B2B/nhập nhầm: SL=250, Tổng tiền=62,500,000 VNĐ"
+FPT-ORD-1042,2025-03-28,FPT_010,CUST-867,Laptop,4,18000000,,ERR_05_MISSING_MANDATORY,Khuyết thiếu trường: Payment_Method
+FPT-ORD-1045,2025-05-11,,CUST-775,Laptop,3,25000000,Ví ShopeePay,ERR_05_MISSING_MANDATORY,Khuyết thiếu trường: Store_ID
+FPT-ORD-1050,2025-04-05,FPT_006,,Phụ kiện,4,650000,Tiền mặt (COD),ERR_05_MISSING_MANDATORY,Khuyết thiếu trường: Customer_ID
+FPT-ORD-1055,2025-02-25,FPT_007,CUST-349,Laptop,2,Liên hệ,Ví ShopeePay,ERR_02_INVALID_NUMERIC,Số lượng (2) hoặc đơn giá (Liên hệ) không hợp lệ / <= 0
